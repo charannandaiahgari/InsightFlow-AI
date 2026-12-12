@@ -1,0 +1,34 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Trained model files
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
